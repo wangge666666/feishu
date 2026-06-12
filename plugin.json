@@ -1,12 +1,12 @@
-ï»¿{
+{
   "manifest_version": 1,
   "plugin_id": "video_data_crawler_001",
   "name": {
-    "zh_cn": "è§†é¢‘æ•°æ®æŠ“å–åŠ©æ‰‹",
+    "zh_cn": "ÊÓÆµÊı¾İ×¥È¡ÖúÊÖ",
     "en_us": "Video Data Crawler"
   },
   "description": {
-    "zh_cn": "ç²˜è´´Bç«™/æŠ–éŸ³/YouTubeè§†é¢‘é“¾æ¥ï¼Œè‡ªåŠ¨æŠ“å–åšä¸»åç§°ã€è§†é¢‘è¯¦æƒ…ã€å‘å¸ƒæ—¶é—´ã€æ’­æ”¾é‡ã€å¼¹å¹•é‡ã€ç‚¹èµé‡ã€è½¬å‘é‡ã€æ”¶è—é‡ã€è¯„è®ºæ•°ç­‰æ•°æ®ï¼Œä¸€é”®å†™å…¥é£ä¹¦å¤šç»´è¡¨æ ¼ã€‚æŠ–éŸ³é€šè¿‡åç«¯ä»£ç†æŠ“å–ã€‚",
+    "zh_cn": "Õ³ÌùBÕ¾/¶¶Òô/YouTubeÊÓÆµÁ´½Ó£¬×Ô¶¯×¥È¡²©Ö÷Ãû³Æ¡¢ÊÓÆµÏêÇé¡¢·¢²¼Ê±¼ä¡¢²¥·ÅÁ¿¡¢µ¯Ä»Á¿¡¢µãÔŞÁ¿¡¢×ª·¢Á¿¡¢ÊÕ²ØÁ¿¡¢ÆÀÂÛÊıµÈÊı¾İ£¬Ò»¼üĞ´Èë·ÉÊé¶àÎ¬±í¸ñ¡£¶¶ÒôÍ¨¹ıºó¶Ë´úÀí×¥È¡¡£",
     "en_us": "Paste a Bilibili/Douyin/YouTube video link, auto-fetch metadata (creator, stats, etc.) and write into Feishu Base. Douyin uses backend proxy."
   },
   "icon": "icon.svg",
@@ -14,7 +14,7 @@
   "plugin_type": "base",
   "base": {
     "config": {
-      "domain": "https://YOUR_DOMAIN_HERE",
+      "domain": "https://feishu-production.up.railway.app",
       "permissions": [
         "base:table:read",
         "base:field:read",
