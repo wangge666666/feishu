@@ -1,0 +1,32 @@
+﻿{
+  "name": "feishu-video-crawler-plugin",
+  "version": "2.0.0",
+  "description": "Feishu Base plugin - paste video link to auto-fetch metadata (Bilibili/Douyin/YouTube) and write into Feishu Base",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "docker:build": "docker build -t feishu-video-crawler .",
+    "docker:run": "docker run -d -p 3000:3000 --restart=always --name feishu-plugin feishu-video-crawler",
+    "docker:stop": "docker stop feishu-plugin && docker rm feishu-plugin",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop feishu-video-crawler",
+    "pm2:logs": "pm2 logs feishu-video-crawler"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "playwright": "^1.60.0"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "base",
+    "plugin",
+    "video",
+    "crawler",
+    "bilibili",
+    "douyin"
+  ],
+  "license": "MIT"
+}

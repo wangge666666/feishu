@@ -1,0 +1,27 @@
+﻿{
+  "manifest_version": 1,
+  "plugin_id": "video_data_crawler_001",
+  "name": {
+    "zh_cn": "视频数据抓取助手",
+    "en_us": "Video Data Crawler"
+  },
+  "description": {
+    "zh_cn": "粘贴B站/抖音/YouTube视频链接，自动抓取博主名称、视频详情、发布时间、播放量、弹幕量、点赞量、转发量、收藏量、评论数等数据，一键写入飞书多维表格。抖音通过后端代理抓取。",
+    "en_us": "Paste a Bilibili/Douyin/YouTube video link, auto-fetch metadata (creator, stats, etc.) and write into Feishu Base. Douyin uses backend proxy."
+  },
+  "icon": "icon.svg",
+  "main": "src/index.html",
+  "plugin_type": "base",
+  "base": {
+    "config": {
+      "domain": "https://YOUR_DOMAIN_HERE",
+      "permissions": [
+        "base:table:read",
+        "base:field:read",
+        "base:field:write",
+        "base:record:read",
+        "base:record:write"
+      ]
+    }
+  }
+}

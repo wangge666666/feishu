@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>视频数据抓取助手</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header class="app-header">
+      <h1>🎬 视频数据抓取助手</h1>
+      <p class="subtitle">粘贴视频链接，一键抓取数据到多维表格</p>
+    </header>
+
+    <!-- Input area -->
+    <section class="input-section">
+      <div class="input-row">
+        <input
+          type="text"
+          id="video-url"
+          class="url-input"
+          placeholder="粘贴 B站 / 抖音 / YouTube 视频链接..."
+          autocomplete="off"
+        />
+        <button id="fetch-btn" class="btn btn-primary btn-fetch">🔍 抓取数据</button>
+      </div>
+      <p class="hint">支持平台：哔哩哔哩 (B站)、抖音、YouTube</p>
+    </section>
+
+    <!-- Status messages -->
+    <div id="status-bar" class="status-bar" style="display:none"></div>
+
+    <!-- Result card -->
+    <div id="result-card" class="result-card" style="display:none">
+      <!-- Video cover & basic info -->
+      <div class="video-header">
+        <img id="video-cover" class="video-cover" src="" alt="封面" />
+        <div class="video-info">
+          <h2 id="video-title" class="video-title"></h2>
+          <div class="video-meta">
+            <span id="video-platform" class="platform-badge"></span>
+            <span id="video-owner" class="video-owner"></span>
+            <span id="video-date" class="video-date"></span>
+          </div>
+          <p id="video-desc" class="video-desc"></p>
+        </div>
+      </div>
+
+      <!-- Stats grid -->
+      <div class="stats-grid" id="stats-grid"></div>
+
+      <!-- Action buttons -->
+      <div class="action-buttons">
+        <button id="write-btn" class="btn btn-success">📝 写入多维表格</button>
+        <button id="clear-btn" class="btn btn-secondary">清除</button>
+      </div>
+    </div>
+
+    <!-- Table field mapping hint (shown after successful write) -->
+    <div id="write-hint" class="write-hint" style="display:none">
+      <p>✅ 数据已写入表格，请检查以下字段是否匹配：</p>
+      <div id="field-mapping" class="field-mapping"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>v2.0.0 | 视频数据抓取助手</p>
+    </footer>
+  </div>
+
+  <!-- Feishu Base JSSDK -->
+  <script src="https://sf16-sg.larksuitecdn.com/obj/feishu-static/feishu-base-jssdk/latest/index.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
